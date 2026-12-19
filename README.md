@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Milan Makwana_ Neon Developer Portfolio Banner.png" width="100%" alt="Milan K Makwana Developer Banner">
+  <img src="Milan K. Makwana Developer Banner.png" width="100%" alt="Milan K Makwana Developer Banner">
 </p>
 
 # 👋 Hi, I'm Milan K. Makwana
